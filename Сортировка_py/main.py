@@ -107,5 +107,5 @@ for j in count:
             file.write(str(lines[i]) + "\n")
         file.write(f"Количество фигур: {j} \n")
     with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/Сортировка_py/time", "a+") as file:
-        file.write(f"Файл input_{j} отсортирован ({n} строк) на python за {ms:.3f} мс, Количество фигур: {j} \n") #время
-    print(f"Файл input_{j} ({n} строк) отсортирован на python за {ms:.3f} мс")
+        file.write(f"Файл input_{j} отсортирован на python за {ms:.3f} мс, Количество фигур: {j} \n") #время
+    # print(f"Файл input_{j} ({n} строк) отсортирован на python за {ms:.3f} мс")

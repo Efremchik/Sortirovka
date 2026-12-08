@@ -1,23 +1,23 @@
 Не сортированный: 
-{'type': 'rectangle', 'colour': 'красный', 'square': 12.0, 'perimeter': 12.0, 'coordinates': [5, -2, -7, -3]}
-{'type': 'circle', 'colour': 'зеленый', 'square': 28.274, 'perimeter': 18.85, 'coordinates': [8, 4, 3]}
-{'type': 'circle', 'colour': 'голубой', 'square': 50.265, 'perimeter': 25.133, 'coordinates': [2, -10, 4]}
-{'type': 'circle', 'colour': 'синий', 'square': 28.274, 'perimeter': 18.85, 'coordinates': [-2, -9, 3]}
-{'type': 'rectangle', 'colour': 'синий', 'square': 26.0, 'perimeter': 26.0, 'coordinates': [7, -7, 9, 6]}
-{'type': 'rectangle', 'colour': 'зеленый', 'square': 32.0, 'perimeter': 32.0, 'coordinates': [0, 0, -8, 4]}
-{'type': 'rectangle', 'colour': 'зеленый', 'square': 90.0, 'perimeter': 90.0, 'coordinates': [-8, 5, 7, -1]}
-{'type': 'rectangle', 'colour': 'оранжевый', 'square': 26.0, 'perimeter': 26.0, 'coordinates': [4, 2, -9, 4]}
-{'type': 'rectangle', 'colour': 'зеленый', 'square': 52.0, 'perimeter': 52.0, 'coordinates': [8, -8, 4, 5]}
-{'type': 'rectangle', 'colour': 'желтый', 'square': 30.0, 'perimeter': 30.0, 'coordinates': [5, 0, 0, -6]}
+{'type': 'circle', 'colour': 'голубой', 'square': 12.566, 'perimeter': 12.566, 'coordinates': [-1, -9, 2]}
+{'type': 'triangle', 'colour': 'синий', 'square': 66.5, 'perimeter': 44.732, 'coordinates': [9, 3, -8, -8, 0, 5]}
+{'type': 'triangle', 'colour': 'зеленый', 'square': 29.5, 'perimeter': 27.822, 'coordinates': [-7, -1, 1, 2, 0, 9]}
+{'type': 'rectangle', 'colour': 'голубой', 'square': 12.0, 'perimeter': 12.0, 'coordinates': [5, 5, 3, -1]}
+{'type': 'triangle', 'colour': 'желтый', 'square': 15.0, 'perimeter': 18.294, 'coordinates': [-2, -2, 3, -2, -1, -8]}
+{'type': 'rectangle', 'colour': 'зеленый', 'square': 12.0, 'perimeter': 12.0, 'coordinates': [-5, -4, -3, 2]}
+{'type': 'circle', 'colour': 'желтый', 'square': 78.54, 'perimeter': 31.416, 'coordinates': [2, 3, 5]}
+{'type': 'circle', 'colour': 'зеленый', 'square': 12.566, 'perimeter': 12.566, 'coordinates': [4, -4, 2]}
+{'type': 'rectangle', 'colour': 'фиолетовый', 'square': 8.0, 'perimeter': 8.0, 'coordinates': [4, -7, 3, 1]}
+{'type': 'circle', 'colour': 'оранжевый', 'square': 28.274, 'perimeter': 18.85, 'coordinates': [-6, 4, 3]}
 Сортированный: 
-{'type': 'rectangle', 'colour': 'зеленый', 'square': 90.0, 'perimeter': 90.0, 'coordinates': [-8, 5, 7, -1]}
-{'type': 'rectangle', 'colour': 'зеленый', 'square': 52.0, 'perimeter': 52.0, 'coordinates': [8, -8, 4, 5]}
-{'type': 'circle', 'colour': 'голубой', 'square': 50.265, 'perimeter': 25.133, 'coordinates': [2, -10, 4]}
-{'type': 'rectangle', 'colour': 'зеленый', 'square': 32.0, 'perimeter': 32.0, 'coordinates': [0, 0, -8, 4]}
-{'type': 'rectangle', 'colour': 'желтый', 'square': 30.0, 'perimeter': 30.0, 'coordinates': [5, 0, 0, -6]}
-{'type': 'circle', 'colour': 'зеленый', 'square': 28.274, 'perimeter': 18.85, 'coordinates': [8, 4, 3]}
-{'type': 'circle', 'colour': 'синий', 'square': 28.274, 'perimeter': 18.85, 'coordinates': [-2, -9, 3]}
-{'type': 'rectangle', 'colour': 'синий', 'square': 26.0, 'perimeter': 26.0, 'coordinates': [7, -7, 9, 6]}
-{'type': 'rectangle', 'colour': 'оранжевый', 'square': 26.0, 'perimeter': 26.0, 'coordinates': [4, 2, -9, 4]}
-{'type': 'rectangle', 'colour': 'красный', 'square': 12.0, 'perimeter': 12.0, 'coordinates': [5, -2, -7, -3]}
+{'type': 'circle', 'colour': 'желтый', 'square': 78.54, 'perimeter': 31.416, 'coordinates': [2, 3, 5]}
+{'type': 'triangle', 'colour': 'синий', 'square': 66.5, 'perimeter': 44.732, 'coordinates': [9, 3, -8, -8, 0, 5]}
+{'type': 'triangle', 'colour': 'зеленый', 'square': 29.5, 'perimeter': 27.822, 'coordinates': [-7, -1, 1, 2, 0, 9]}
+{'type': 'circle', 'colour': 'оранжевый', 'square': 28.274, 'perimeter': 18.85, 'coordinates': [-6, 4, 3]}
+{'type': 'triangle', 'colour': 'желтый', 'square': 15.0, 'perimeter': 18.294, 'coordinates': [-2, -2, 3, -2, -1, -8]}
+{'type': 'circle', 'colour': 'голубой', 'square': 12.566, 'perimeter': 12.566, 'coordinates': [-1, -9, 2]}
+{'type': 'circle', 'colour': 'зеленый', 'square': 12.566, 'perimeter': 12.566, 'coordinates': [4, -4, 2]}
+{'type': 'rectangle', 'colour': 'голубой', 'square': 12.0, 'perimeter': 12.0, 'coordinates': [5, 5, 3, -1]}
+{'type': 'rectangle', 'colour': 'зеленый', 'square': 12.0, 'perimeter': 12.0, 'coordinates': [-5, -4, -3, 2]}
+{'type': 'rectangle', 'colour': 'фиолетовый', 'square': 8.0, 'perimeter': 8.0, 'coordinates': [4, -7, 3, 1]}
 Количество фигур: 10 
