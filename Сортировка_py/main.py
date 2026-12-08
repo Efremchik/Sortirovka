@@ -36,7 +36,7 @@ for j in count:
                      "square": rex.square,
                      "perimeter": rex.perimeter,
                      "colour": colour_all.index(rex.colour)})
-    with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/output_all/input_{j}.bin", "wb") as file:
+    with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/input_all/input_{j}.bin", "wb") as file:
         file.write(struct.pack("i", len(data)))
         for rex in data:
             file.write(struct.pack(
@@ -60,7 +60,7 @@ for j in count:
                 file.write(struct.pack("i", value))
     #логика считывания bin
     start = perf_counter() #начало отчета на начале считывания файда исходного
-    with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/output_all/input_{j}.bin", "rb") as file:
+    with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/input_all/input_{j}.bin", "rb") as file:
         # количество объектов
         count = struct.unpack("i", file.read(4))[0]
         lines = []
@@ -96,7 +96,7 @@ for j in count:
                 lines[k], lines[k + 1] = lines[k + 1], lines[k]
     end = perf_counter() #Конец счетчика на конце вычисления сортировки
     ms = (end - start) * 1000
-     #запись в output
+    #запись в output
     with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/Сортировка_py/output_{j}", "w+") as file:
          file.write("Не сортированный: \n")
          for i in range(len(lf)):
@@ -107,5 +107,5 @@ for j in count:
             file.write(str(lines[i]) + "\n")
         file.write(f"Количество фигур: {j} \n")
     with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/Сортировка_py/time", "a+") as file:
-        file.write(f"Файл input_{j} отсортирован ({n} строк) за {ms:.3f} мс, Количество фигур: {j} \n") #время
-    print(f"Файл input_{j} ({n} строк) отсортирован за {ms:.3f} мс")
+        file.write(f"Файл input_{j} отсортирован ({n} строк) на python за {ms:.3f} мс, Количество фигур: {j} \n") #время
+    print(f"Файл input_{j} ({n} строк) отсортирован на python за {ms:.3f} мс")
