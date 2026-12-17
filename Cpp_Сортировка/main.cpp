@@ -17,7 +17,7 @@ string colour_all[7] = {"красный", "оранжевый", "желтый", 
 string obj_count[3] = {"circle", "rectangle", "triangle"};
 
 int main() {
-    ofstream file3("/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/Cpp_Сортировка/time.txt");
+    ofstream file3("/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/Cpp_Сортировка/time_cpp.txt");
     file3.close();
     int c[4] = {10, 100, 500, 2500};
     for (int i=0; i<4; i++) {
@@ -80,7 +80,7 @@ int main() {
             file2 << "]}\n";
         }
         file2.close();
-        ofstream file3("/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/Cpp_Сортировка/time.txt", ios::app);
+        ofstream file3("/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/Cpp_Сортировка/time_cpp.txt", ios::app);
             file3 << "Файл input_" << to_string(c[i]) << " отсортирован на cpp за " << to_string(ms) << " мс. Количество фигур: "<< to_string(c[i]) << ".\n";
         file3.close();
     }

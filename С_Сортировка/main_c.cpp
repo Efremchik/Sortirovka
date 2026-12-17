@@ -16,7 +16,7 @@ const char *colour_all[7] = {"красный", "оранжевый", "желты
 const char *obj_count[3]  = {"circle", "rectangle", "triangle"};
 
 int main(void) {
-    FILE *file3 = fopen("/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/Cpp_Сортировка/time.txt", "w");
+    FILE *file3 = fopen("/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/С_Сортировка/time_c.txt", "w");
     if (file3) fclose(file3);
 
     int c[4] = {10, 100, 500, 2500};
@@ -107,7 +107,7 @@ int main(void) {
         }
         fclose(file2);
 
-        FILE *file3a = fopen("/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/С_Сортировка/time.txt", "a");
+        FILE *file3a = fopen("/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/С_Сортировка/time_c.txt", "a");
         fprintf(file3a, "Файл input_%d отсортирован на c за %f мс. Количество фигур: %d.\n", c[i], ms, c[i]);
         fclose(file3a);
 

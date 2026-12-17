@@ -24,7 +24,7 @@ class Object:
 
 count = [10, 100, 500, 2500]
 
-with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/Сортировка_py/time", "w") as file:
+with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/Сортировка_py/time_py", "w") as file:
     None
 for j in count:
     data = []
@@ -106,6 +106,6 @@ for j in count:
         for i in range(len(lines)):
             file.write(str(lines[i]) + "\n")
         file.write(f"Количество фигур: {j} \n")
-    with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/Сортировка_py/time", "a+") as file:
+    with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/Сортировка_py/time_py", "a+") as file:
         file.write(f"Файл input_{j} отсортирован на python за {ms:.3f} мс, Количество фигур: {j} \n") #время
     # print(f"Файл input_{j} ({n} строк) отсортирован на python за {ms:.3f} мс")
