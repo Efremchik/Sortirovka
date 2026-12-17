@@ -13,11 +13,11 @@ obj = {"circle":[[0, 0], 0],
 
 class Object:
     def __init__(self, colour, figure, coordinates):
-        self.colour = colour_all[randrange(len(colour_all))]
         n = randrange(3)
-        self.type = n
-        self.figure = list(obj.keys())[n]
         coord_square = coordinate(n)
+        self.colour = coord_square[3]
+        self.type = n
+        self.figure = coord_square[4]
         self.coordinates = coord_square[0]
         self.square = coord_square[1]
         self.perimeter = coord_square[2]
