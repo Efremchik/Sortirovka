@@ -28,10 +28,6 @@ int main(void) {
                  c[i]);
 
         FILE *file = fopen(inPath, "rb");
-        // if (!file) {
-        //     fprintf(stderr, "Не удалось открыть файл: %s\n", inPath);
-        //     continue;
-        // }
 
         int count;
         fread(&count, sizeof(int), 1, file);
